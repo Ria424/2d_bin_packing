@@ -7,9 +7,9 @@ from src.base import Bin, Placement, Rectangle
 
 @dataclass(slots=True)
 class Shelf:
-    y: int
-    height: int
-    used_width: int = 0
+    y: float
+    height: float
+    used_width: float = 0
     placements: list[Placement] = field(default_factory=list)
 
 

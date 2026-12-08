@@ -6,20 +6,20 @@ from typing import Protocol
 @dataclass(slots=True)
 class Rectangle:
     id: int
-    width: int
-    height: int
+    width: float
+    height: float
 
 @dataclass
 class Placement:
     id: int
-    x: int
-    y: int
-    width: int
-    height: int
+    x: float
+    y: float
+    width: float
+    height: float
 
 class Bin(Protocol):
-    width: int
-    height: int
+    width: float
+    height: float
 
     def get_placements(self) -> Iterable[Placement]: ...
 
